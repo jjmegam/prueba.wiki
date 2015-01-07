@@ -2,4 +2,4 @@
 
 ## SEGUNDO TÍTULO
 ***
-[ACCESO A GOOGLE](www.http://grabilla.com/05107-2d9bb0d1-00de-4667-9748-fc7fc9f22f75.png)
+[ACCESO A GOOGLE](www.grabilla.com/05107-2d9bb0d1-00de-4667-9748-fc7fc9f22f75.png)
